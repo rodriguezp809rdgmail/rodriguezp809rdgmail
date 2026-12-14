@@ -22,7 +22,7 @@ Most of my professional work lives in private repositories (government and clien
 | **SELEM** | Hotel and rentals management for a real business: room board, housekeeping, tax invoices, payroll | React · Express · Prisma · PostgreSQL |
 | **VUC platform** | Government digital services suite: visual BPMN designer, monitoring, SLA, citizen front office | Angular 18 · bpmn-js · Tailwind |
 | **AI E2E Test Panel** | QA describes a test in plain language; an AI agent writes it, verifies it in a real browser and opens a PR | Angular 20 · .NET 10 · Playwright MCP |
-| **Hearthfall** | Co-op pixel-art life-sim RPG | Unity 6 · C# · Netcode |
+| **Co-op RPG (in development)** | Pixel-art co-op life-sim game with online multiplayer | Unity 6 · C# · Netcode |
 
 More, with screenshots: **[rodrigorp.dev](https://www.rodrigorp.dev/#project)**
 
