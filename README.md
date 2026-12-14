@@ -24,7 +24,7 @@ Most of my professional work lives in private repositories (government and clien
 | **AI E2E Test Panel** | QA describes a test in plain language; an AI agent writes it, verifies it in a real browser and opens a PR | Angular 20 · .NET 10 · Playwright MCP |
 | **Co-op RPG (in development)** | Pixel-art co-op life-sim game with online multiplayer | Unity 6 · C# · Netcode |
 
-More, with screenshots: **[rodrigorp.dev](https://www.rodrigorp.dev/#project)**
+More, with case studies: **[rodrigorp.dev](https://www.rodrigorp.dev/#work)** · The portfolio itself is open source: **[rodrigorp.dev repo](https://github.com/rodriguezp809rdgmail/rodrigorp.dev)** (Angular 21, signals, prerendered EN/ES, WebGL).
 
 ### Tech
 
